@@ -1,10 +1,10 @@
-![Field-note header: Kenji Ratanaputra, Data Scientist / AI & ML Engineer, Yogyakarta, Indonesia. Data work that shows its work.](assets/profile-header.png)
+![Kenji Ratanaputra, Data Scientist / AI & ML Engineer. Data work that shows its work. kenji.works, github.com/Kenzi-GIT](assets/profile-header.png)
 
-I build data work that shows its work: the source, the transformation, the check, and the code. CS at UGM, currently interning at Diskominfo Kulon Progo.
+I build data work that shows its work: the source, the transformation, the check, and the code. CS at UGM, currently interning at Diskominfo Kulon Progo. See [kenji.works](https://kenji.works) for case studies.
 
 ## 01 / Current work
 
-- **Data Science Intern, Diskominfo Kulon Progo** — frontend Next.js for an operational agriculture dashboard. Seven-member team, UI/UX to API integration.
+- **Software Engineering Intern, Diskominfo Kulon Progo** - frontend Next.js for an operational agriculture dashboard. Seven-member team, UI/UX to API integration.
 - **Interests** — reproducible analysis, NLP, computer vision, and applied ML systems with code you can inspect.
 
 ## 02 / Selected work
@@ -27,4 +27,4 @@ I build data work that shows its work: the source, the transformation, the check
 
 ## 04 / Elsewhere
 
-[LinkedIn](https://www.linkedin.com/in/kenjiratanaputra) · [Email](mailto:kenjiratanaputra@gmail.com)
+[Portfolio](https://kenji.works) · [LinkedIn](https://www.linkedin.com/in/kenjiratanaputra) · [Email](mailto:kenjiratanaputra@gmail.com)
